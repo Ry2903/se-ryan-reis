@@ -30,7 +30,7 @@
 - **Link do TinkerCad:**
 
 ### 7. Termômetro:
-Carlos, Kauã, Heitor e Jhonathan;
+- Carlos, Kauã, Heitor e Jhonathan;
 - **Link do TinkerCad:** https://www.tinkercad.com/things/aBZfzw1GZ9w-sensor-de-temperatura-20-projeto-coletivo
 
 ### 8. Maquete:
